@@ -1,2 +1,2 @@
-# OpenFisca-Parsers wiki
+OpenFisca-Parsers wiki
 

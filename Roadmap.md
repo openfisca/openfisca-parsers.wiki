@@ -1,17 +1,17 @@
-== Buts du projet
+# Buts du projet
 
 Séparer la définition des règles de calcul des impôts de leur calcul. Intégrer les règles du calculateur des impôts sur le revenu et l'ISF de Bercy.
 
-== Ce qui est déjà fait
+# Ce qui est déjà fait
 
 * Parser le langage M pour produire un AST M simplifié.
 
-== Ce qui est en cours
+# Ce qui est en cours
 
 * Définir la structure de l'ASG OpenFisca.
 * Parser le code numpy et produire un ASG OpenFisca.
 
-== Ce qui reste à faire (par ordre de priorité)
+# Ce qui reste à faire (par ordre de priorité)
 
 * Transformer l'AST M simplifié en un ASG OpenFisca.
 * Sérialiser/désérialiser l'ASG OpenFisca en utilisant le format JSON Graph.

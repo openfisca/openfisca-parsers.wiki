@@ -18,6 +18,13 @@
 
 # Ce qui reste à faire (par ordre de priorité)
 
+
+* Etablir une signature des fonctions pour assister le merge auto avec: 
+- parametres de la loi 
+- nb de variables dépendantes et appelantes
+- histogram: dictionaire indexé sur la variable et le nom des variables / parametres qui l'appelle
+
+
 * Par Travis, automatiser la mise à jour de l'ASG OpenFisca lors d'une modification du code M ou du code numpy.
 * Définir un DSL en bijection avec l'ASG OpenFisca. Ecrire un parseur (avec [OHM](https://github.com/cdglabs/ohm), [PEG.js](https://github.com/pegjs/pegjs) ?). Ecrire un sérialiseur ASG -> DSL.
 * Définir et implémenter un système de commentaires libres type key/value qui permette pour une formule de revenir à son origine juridique.
